@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sarah</string>
+    <string name="accessibility_description">Lets Sarah read the screen, tap, scroll, go Home/Back, open apps and play YouTube videos when you ask her to. Nothing is done without your command.</string>
+</resources>

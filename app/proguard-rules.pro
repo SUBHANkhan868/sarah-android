@@ -1,0 +1,4 @@
+-keep class com.subhan.sarah.data.** { *; }
+-keep class com.subhan.sarah.services.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**
